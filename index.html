@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<body style="text-align:center;font-family:sans-serif;background:#1b1030;color:#fff">
+<h1 id="q">Bạn muốn tra điểm</h1>
+<button id="co" onclick="chonCo()" style="font-size:22px;padding:12px 28px">Có</button>
+<button id="khong" onclick="chay()" style="font-size:22px;padding:12px 28px">Không</button>
+<div id="kq"></div>
+<script>
+function chonCo(){
+  q.textContent='Chúc mừng! 🎉';
+  co.remove(); khong.remove();
+  kq.innerHTML='<img src="anh.jpg" style="max-width:90%"><br>'+
+    '<video src="video.mp4" style="max-width:90%" controls playsinline loop></video>';
+  kq.querySelector('video').play();
+}
+function chay(){
+  khong.style.position='fixed';
+  khong.style.left=Math.random()*70+'%';
+  khong.style.top=Math.random()*80+'%';
+}
+</script>
